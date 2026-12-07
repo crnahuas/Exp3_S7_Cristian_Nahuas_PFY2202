@@ -2,6 +2,8 @@
 
 Rumbo permite explorar destinos de Chile y Sudamérica, comparar vuelos y hoteles, y calcular el valor de un viaje para una persona. Los destinos se consultan mediante REST; los vuelos y alojamientos, mediante GraphQL con Apollo Client.
 
+[Aplicación publicada](https://crnahuas.github.io/Exp3_S7_Cristian_Nahuas_PFY2202/)
+
 ## Ejecutar
 
 Requiere Node.js 24 y npm.

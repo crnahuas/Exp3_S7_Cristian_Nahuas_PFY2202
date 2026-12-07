@@ -26,9 +26,9 @@ El workflow `.github/workflows/verify.yml` instala las dependencias y Cypress, e
 
 ## GitHub Pages
 
-El workflow permite publicar la aplicación como sitio estático mediante GitHub Pages.
+La aplicación está disponible en [GitHub Pages](https://crnahuas.github.io/Exp3_S7_Cristian_Nahuas_PFY2202/).
 
-El flujo `.github/workflows/deploy.yml` compila y publica `dist/` al ejecutarlo manualmente desde Actions. Para usarlo, configura el origen de Pages como GitHub Actions en el repositorio. La verificación automática se ejecuta en cada push; el despliegue se inicia de forma manual.
+El flujo `.github/workflows/deploy.yml` compila y publica `dist/` al ejecutarlo manualmente desde Actions. El origen de Pages del repositorio está configurado como GitHub Actions. La verificación automática se ejecuta en cada push; el despliegue se inicia de forma manual.
 
 `base: "./"` permite resolver recursos dentro del subdirectorio del sitio. HashRouter conserva la navegación después de `#`, sin reglas de redirección del servidor. Las fotografías, fuentes, solicitudes API y el Service Worker utilizan la misma base de publicación.
 
