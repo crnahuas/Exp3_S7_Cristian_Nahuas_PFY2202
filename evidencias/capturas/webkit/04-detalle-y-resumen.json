@@ -1,0 +1,13 @@
+{
+  "motor": "webkit",
+  "version": "27.2",
+  "proyecto": "webkit",
+  "caso": "REST y GraphQL entregan opciones coherentes y calculan el total",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "fecha": "2026-12-07T23:14:51.769Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4180/#/destinos/puerto-natales"
+}

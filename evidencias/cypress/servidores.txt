@@ -1,0 +1,13 @@
+
+> pruebas-e2e-cristian-nahuas-pfy2202@1.0.0 dev
+> vite --host 127.0.0.1 --port 5177 --strictPort
+
+
+  VITE v8.3.8  ready in 60 ms
+
+  ➜  Local:   http://127.0.0.1:5177/
+
+> pruebas-e2e-cristian-nahuas-pfy2202@1.0.0 preview
+> vite preview --host 127.0.0.1 --port 4180 --strictPort
+
+  ➜  Local:   http://127.0.0.1:4180/

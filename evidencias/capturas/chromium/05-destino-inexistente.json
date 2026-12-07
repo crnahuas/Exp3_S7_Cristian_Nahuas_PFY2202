@@ -1,0 +1,13 @@
+{
+  "motor": "chromium",
+  "version": "159.0.8154.6",
+  "proyecto": "chromium",
+  "caso": "producción ignora simulación y un destino inexistente no consulta GraphQL",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "fecha": "2026-12-07T23:13:59.962Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4180/#/destinos/no-existe"
+}

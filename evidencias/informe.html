@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Pruebas de Rumbo</title>
+<style>
+    body {
+        font: 16px/1.6 system-ui;
+        max-width: 1150px;
+        margin: 40px auto;
+        padding: 0 20px;
+        color: #163342;
+        background: #f5f7f8
+    }
+
+    h1,
+    h2 {
+        line-height: 1.2
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        background: white
+    }
+
+    td,
+    th {
+        padding: 12px;
+        text-align: left;
+        border: 1px solid #c7d1d6
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto
+    }
+
+    figure.capture {
+        margin: 30px auto;
+        max-width: min(100%, var(--capture-width))
+    }
+
+    .capture-preview {
+        display: block;
+        border: 1px solid #c7d1d6;
+        box-sizing: border-box
+    }
+
+    .capture-mobile .capture-preview {
+        max-height: 760px;
+        max-height: min(80vh, 760px);
+        overflow-y: auto;
+        overscroll-behavior: contain
+    }
+
+    .capture figcaption {
+        margin-top: 8px;
+        overflow-wrap: anywhere;
+        font-size: 14px;
+        line-height: 1.5
+    }
+
+    a {
+        color: #075b91
+    }
+</style>
+<h1>Pruebas de Rumbo</h1>
+<p>Jest y RTL: 112/112 pruebas. Cypress: 10 aprobadas. Las integraciones REST y GraphQL responden mediante MSW local.
+</p>
+<h2>Verificaciones</h2>
+<ul>
+    <li>ESLint: correcto · <a href="lint-salida.txt">Salida original</a></li>
+    <li>Jest y RTL: correcto · <a href="jest-salida.txt">Salida original</a></li>
+    <li>Cypress E2E: correcto · <a href="cypress-salida.txt">Salida original</a></li>
+</ul>
+<h2>Cobertura de Jest</h2>
+<table>
+    <tr>
+        <th>Métrica</th>
+        <th>Cobertura</th>
+    </tr>
+    <tr>
+        <td>lines</td>
+        <td>97.06%</td>
+    </tr>
+    <tr>
+        <td>statements</td>
+        <td>96.01%</td>
+    </tr>
+    <tr>
+        <td>functions</td>
+        <td>97.14%</td>
+    </tr>
+    <tr>
+        <td>branches</td>
+        <td>94.26%</td>
+    </tr>
+</table>
+<h2>Recorridos Cypress</h2>
+<table>
+    <tr>
+        <th>Entorno</th>
+        <th>Comportamiento esperado</th>
+        <th>Resultado</th>
+    </tr>
+    <tr>
+        <td>desarrollo</td>
+        <td>Rumbo: recorridos E2E con REST, Apollo y MSW › 01 - Busca desde Inicio y consulta vuelos y hoteles del
+            destino</td>
+        <td>passed</td>
+    </tr>
+    <tr>
+        <td>desarrollo</td>
+        <td>Rumbo: recorridos E2E con REST, Apollo y MSW › 02 - Combina filtros y conserva la búsqueda al volver del
+            detalle</td>
+        <td>passed</td>
+    </tr>
+    <tr>
+        <td>desarrollo</td>
+        <td>Rumbo: recorridos E2E con REST, Apollo y MSW › 03 - Selecciona vuelo y hotel, calcula el total y excluye
+            agotados</td>
+        <td>passed</td>
+    </tr>
+    <tr>
+        <td>desarrollo</td>
+        <td>Rumbo: recorridos E2E con REST, Apollo y MSW › 04 - Cambia estadía, fecha y destino sin reutilizar
+            selecciones anteriores</td>
+        <td>passed</td>
+    </tr>
+    <tr>
+        <td>desarrollo</td>
+        <td>Rumbo: recorridos E2E con REST, Apollo y MSW › 05 - Muestra un error REST y recupera el catálogo al
+            reintentar</td>
+        <td>passed</td>
+    </tr>
+    <tr>
+        <td>desarrollo</td>
+        <td>Rumbo: recorridos E2E con REST, Apollo y MSW › 06 - Recupera un error GraphQL y permite usar los vuelos de
+            una respuesta parcial</td>
+        <td>passed</td>
+    </tr>
+    <tr>
+        <td>desarrollo</td>
+        <td>Rumbo: recorridos E2E con REST, Apollo y MSW › 07 - Navega en móvil, cierra el menú con Escape y planifica
+            sin desbordamiento</td>
+        <td>passed</td>
+    </tr>
+    <tr>
+        <td>desarrollo</td>
+        <td>Rumbo: recorridos E2E con REST, Apollo y MSW › 08 - Explica destinos y rutas inexistentes y permite volver
+            al catálogo</td>
+        <td>passed</td>
+    </tr>
+    <tr>
+        <td>desarrollo</td>
+        <td>Rumbo: recorridos E2E con REST, Apollo y MSW › 09 - Distingue carga lenta, catálogo vacío y búsqueda sin
+            coincidencias</td>
+        <td>passed</td>
+    </tr>
+    <tr>
+        <td>produccion</td>
+        <td>Rumbo compilado para producción › 10 - Recarga el detalle, limpia selecciones e ignora parámetros de
+            desarrollo</td>
+        <td>passed</td>
+    </tr>
+</table>
+<p><a href="cypress/resultados.json">Resultados originales de Cypress</a> · <a href="jest-resultados.json">Resultados
+        originales de Jest</a> · <a href="../coverage/index.html">Cobertura por archivo (generada localmente)</a></p>
+<h2>Capturas del runner de Cypress</h2>
+<figure class="capture" style="--capture-width:1440px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino-aplicacion.png"
+        aria-label="Abrir captura original: 01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino-aplicacion"><img
+            loading="lazy" width="1440" height="2941"
+            src="cypress/capturas/recorridos.cy.js/01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino-aplicacion.png"
+            alt="01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino-aplicacion"></a>
+    <figcaption>01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino-aplicacion · chrome 158.0.8127.108
+    </figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino.png"
+        aria-label="Abrir captura original: 01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino.png"
+            alt="01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino"></a>
+    <figcaption>01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino · chrome 158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1440px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/02---Combina-filtros-y-conserva-la-b%C3%BAsqueda-al-volver-del-detalle-aplicacion.png"
+        aria-label="Abrir captura original: 02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle-aplicacion"><img
+            loading="lazy" width="1440" height="1922"
+            src="cypress/capturas/recorridos.cy.js/02---Combina-filtros-y-conserva-la-b%C3%BAsqueda-al-volver-del-detalle-aplicacion.png"
+            alt="02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle-aplicacion"></a>
+    <figcaption>02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle-aplicacion · chrome 158.0.8127.108
+    </figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/02---Combina-filtros-y-conserva-la-b%C3%BAsqueda-al-volver-del-detalle.png"
+        aria-label="Abrir captura original: 02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/02---Combina-filtros-y-conserva-la-b%C3%BAsqueda-al-volver-del-detalle.png"
+            alt="02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle"></a>
+    <figcaption>02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle · chrome 158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1440px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados-aplicacion.png"
+        aria-label="Abrir captura original: 03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados-aplicacion"><img
+            loading="lazy" width="1440" height="2446"
+            src="cypress/capturas/recorridos.cy.js/03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados-aplicacion.png"
+            alt="03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados-aplicacion"></a>
+    <figcaption>03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados-aplicacion · chrome 158.0.8127.108
+    </figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados.png"
+        aria-label="Abrir captura original: 03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados.png"
+            alt="03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados"></a>
+    <figcaption>03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados · chrome 158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/04-estadia-siete-noches.png"
+        aria-label="Abrir captura original: 04-estadia-siete-noches"><img loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/04-estadia-siete-noches.png" alt="04-estadia-siete-noches"></a>
+    <figcaption>04-estadia-siete-noches · chrome 158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1440px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/04---Cambia-estad%C3%ADa-fecha-y-destino-sin-reutilizar-selecciones-anteriores-aplicacion.png"
+        aria-label="Abrir captura original: 04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores-aplicacion"><img
+            loading="lazy" width="1440" height="2966"
+            src="cypress/capturas/recorridos.cy.js/04---Cambia-estad%C3%ADa-fecha-y-destino-sin-reutilizar-selecciones-anteriores-aplicacion.png"
+            alt="04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores-aplicacion"></a>
+    <figcaption>04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores-aplicacion · chrome
+        158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/04---Cambia-estad%C3%ADa-fecha-y-destino-sin-reutilizar-selecciones-anteriores.png"
+        aria-label="Abrir captura original: 04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/04---Cambia-estad%C3%ADa-fecha-y-destino-sin-reutilizar-selecciones-anteriores.png"
+            alt="04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores"></a>
+    <figcaption>04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores · chrome 158.0.8127.108
+    </figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/05-error-rest.png"
+        aria-label="Abrir captura original: 05-error-rest"><img loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/05-error-rest.png" alt="05-error-rest"></a>
+    <figcaption>05-error-rest · chrome 158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1440px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/05---Muestra-un-error-REST-y-recupera-el-cat%C3%A1logo-al-reintentar-aplicacion.png"
+        aria-label="Abrir captura original: 05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar-aplicacion"><img
+            loading="lazy" width="1440" height="1922"
+            src="cypress/capturas/recorridos.cy.js/05---Muestra-un-error-REST-y-recupera-el-cat%C3%A1logo-al-reintentar-aplicacion.png"
+            alt="05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar-aplicacion"></a>
+    <figcaption>05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar-aplicacion · chrome 158.0.8127.108
+    </figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/05---Muestra-un-error-REST-y-recupera-el-cat%C3%A1logo-al-reintentar.png"
+        aria-label="Abrir captura original: 05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/05---Muestra-un-error-REST-y-recupera-el-cat%C3%A1logo-al-reintentar.png"
+            alt="05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar"></a>
+    <figcaption>05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar · chrome 158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/06-datos-parciales.png"
+        aria-label="Abrir captura original: 06-datos-parciales"><img loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/06-datos-parciales.png" alt="06-datos-parciales"></a>
+    <figcaption>06-datos-parciales · chrome 158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1440px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial-aplicacion.png"
+        aria-label="Abrir captura original: 06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial-aplicacion"><img
+            loading="lazy" width="1440" height="2941"
+            src="cypress/capturas/recorridos.cy.js/06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial-aplicacion.png"
+            alt="06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial-aplicacion"></a>
+    <figcaption>06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial-aplicacion · chrome
+        158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial.png"
+        aria-label="Abrir captura original: 06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial.png"
+            alt="06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial"></a>
+    <figcaption>06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial · chrome
+        158.0.8127.108</figcaption>
+</figure>
+<figure class="capture capture-mobile" style="--capture-width:390px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/07---Navega-en-m%C3%B3vil-cierra-el-men%C3%BA-con-Escape-y-planifica-sin-desbordamiento-aplicacion.png"
+        aria-label="Abrir captura original: 07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento-aplicacion"><img
+            loading="lazy" width="390" height="4941"
+            src="cypress/capturas/recorridos.cy.js/07---Navega-en-m%C3%B3vil-cierra-el-men%C3%BA-con-Escape-y-planifica-sin-desbordamiento-aplicacion.png"
+            alt="07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento-aplicacion"></a>
+    <figcaption>07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento-aplicacion · chrome
+        158.0.8127.108 · Captura móvil: desplaza para verla completa o haz clic para abrir el original.</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/07---Navega-en-m%C3%B3vil-cierra-el-men%C3%BA-con-Escape-y-planifica-sin-desbordamiento.png"
+        aria-label="Abrir captura original: 07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/07---Navega-en-m%C3%B3vil-cierra-el-men%C3%BA-con-Escape-y-planifica-sin-desbordamiento.png"
+            alt="07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento"></a>
+    <figcaption>07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento · chrome 158.0.8127.108
+    </figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1440px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-cat%C3%A1logo-aplicacion.png"
+        aria-label="Abrir captura original: 08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo-aplicacion"><img
+            loading="lazy" width="1440" height="1922"
+            src="cypress/capturas/recorridos.cy.js/08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-cat%C3%A1logo-aplicacion.png"
+            alt="08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo-aplicacion"></a>
+    <figcaption>08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo-aplicacion · chrome
+        158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-cat%C3%A1logo.png"
+        aria-label="Abrir captura original: 08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-cat%C3%A1logo.png"
+            alt="08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo"></a>
+    <figcaption>08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo · chrome 158.0.8127.108
+    </figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1440px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/09---Distingue-carga-lenta-cat%C3%A1logo-vac%C3%ADo-y-b%C3%BAsqueda-sin-coincidencias-aplicacion.png"
+        aria-label="Abrir captura original: 09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias-aplicacion"><img
+            loading="lazy" width="1440" height="1982"
+            src="cypress/capturas/recorridos.cy.js/09---Distingue-carga-lenta-cat%C3%A1logo-vac%C3%ADo-y-b%C3%BAsqueda-sin-coincidencias-aplicacion.png"
+            alt="09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias-aplicacion"></a>
+    <figcaption>09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias-aplicacion · chrome
+        158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/recorridos.cy.js/09---Distingue-carga-lenta-cat%C3%A1logo-vac%C3%ADo-y-b%C3%BAsqueda-sin-coincidencias.png"
+        aria-label="Abrir captura original: 09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/recorridos.cy.js/09---Distingue-carga-lenta-cat%C3%A1logo-vac%C3%ADo-y-b%C3%BAsqueda-sin-coincidencias.png"
+            alt="09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias"></a>
+    <figcaption>09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias · chrome 158.0.8127.108
+    </figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1440px"><a class="capture-preview"
+        href="cypress/capturas/produccion.cy.js/10---Recarga-el-detalle-limpia-selecciones-e-ignora-par%C3%A1metros-de-desarrollo-aplicacion.png"
+        aria-label="Abrir captura original: 10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo-aplicacion"><img
+            loading="lazy" width="1440" height="2767"
+            src="cypress/capturas/produccion.cy.js/10---Recarga-el-detalle-limpia-selecciones-e-ignora-par%C3%A1metros-de-desarrollo-aplicacion.png"
+            alt="10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo-aplicacion"></a>
+    <figcaption>10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo-aplicacion · chrome
+        158.0.8127.108</figcaption>
+</figure>
+<figure class="capture" style="--capture-width:1920px"><a class="capture-preview"
+        href="cypress/capturas/produccion.cy.js/10---Recarga-el-detalle-limpia-selecciones-e-ignora-par%C3%A1metros-de-desarrollo.png"
+        aria-label="Abrir captura original: 10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo"><img
+            loading="lazy" width="1920" height="1113"
+            src="cypress/capturas/produccion.cy.js/10---Recarga-el-detalle-limpia-selecciones-e-ignora-par%C3%A1metros-de-desarrollo.png"
+            alt="10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo"></a>
+    <figcaption>10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo · chrome 158.0.8127.108
+    </figcaption>
+</figure>
+
+</html>

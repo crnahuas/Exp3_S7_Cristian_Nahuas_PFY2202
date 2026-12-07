@@ -1,0 +1,13 @@
+{
+  "motor": "chromium",
+  "version": "159.0.8154.6",
+  "proyecto": "chromium",
+  "caso": "se adapta a pantallas pequeñas y tablet",
+  "viewport": {
+    "width": 768,
+    "height": 950
+  },
+  "fecha": "2026-12-07T23:14:10.938Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4180/#/destinos/san-pedro"
+}

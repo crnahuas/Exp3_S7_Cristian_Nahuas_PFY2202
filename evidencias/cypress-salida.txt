@@ -1,0 +1,214 @@
+
+> pruebas-e2e-cristian-nahuas-pfy2202@1.0.0 test:e2e
+> node scripts/ejecutar-cypress.mjs
+
+
+> pruebas-e2e-cristian-nahuas-pfy2202@1.0.0 build
+> vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 764 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                               0.92 kB │ gzip:   0.48 kB
+dist/assets/DestinationDetail-Cxsq-o8l.css   10.10 kB │ gzip:   2.03 kB
+dist/assets/index-DFbuhw7-.css               20.18 kB │ gzip:   4.85 kB
+dist/assets/EmptyState-CgDYkujZ.js            0.28 kB │ gzip:   0.21 kB
+dist/assets/NotFound-D02O8ScV.js              0.50 kB │ gzip:   0.32 kB
+dist/assets/rolldown-runtime-XKyaHtl9.js      0.72 kB │ gzip:   0.42 kB
+dist/assets/HowToTravel-BYzen4fx.js           2.92 kB │ gzip:   1.21 kB
+dist/assets/Destinations-BuhbuRcd.js          4.10 kB │ gzip:   1.69 kB
+dist/assets/DestinationDetail-CXvhXAX3.js    14.35 kB │ gzip:   4.21 kB
+dist/assets/index-BAtKM7Sg.js                56.01 kB │ gzip:  18.38 kB
+dist/assets/react-vendor-B9efbZEW.js        172.38 kB │ gzip:  57.09 kB
+dist/assets/graphql-vendor-8QIPXfAf.js      337.44 kB │ gzip:  93.79 kB
+dist/assets/browser-CPegFJbL.js             445.76 kB │ gzip: 165.99 kB
+
+✓ built in 184ms
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Chrome 158 (headless)                                                          │
+  │ Node Version:   v24.21.0 (/usr/local/bin/node)                                                 │
+  │ Specs:          1 found (recorridos.cy.js)                                                     │
+  │ Searched:       cypress/e2e/recorridos.cy.js                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  recorridos.cy.js                                                                (1 of 1)
+
+
+  Rumbo: recorridos E2E con REST, Apollo y MSW
+    ✓ 01 - Busca desde Inicio y consulta vuelos y hoteles del destino (2351ms)
+    ✓ 02 - Combina filtros y conserva la búsqueda al volver del detalle (2345ms)
+    ✓ 03 - Selecciona vuelo y hotel, calcula el total y excluye agotados (1123ms)
+    ✓ 04 - Cambia estadía, fecha y destino sin reutilizar selecciones anteriores (3322ms)
+    ✓ 05 - Muestra un error REST y recupera el catálogo al reintentar (1100ms)
+    ✓ 06 - Recupera un error GraphQL y permite usar los vuelos de una respuesta parcial (2259ms)
+    ✓ 07 - Navega en móvil, cierra el menú con Escape y planifica sin desbordamiento (1969ms)
+    ✓ 08 - Explica destinos y rutas inexistentes y permite volver al catálogo (940ms)
+    ✓ 09 - Distingue carga lenta, catálogo vacío y búsqueda sin coincidencias (3628ms)
+
+
+  9 passing (27s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        9                                                                                │
+  │ Passing:      9                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  21                                                                               │
+  │ Video:        false                                                                            │
+  │ Duration:     26 seconds                                                                       │
+  │ Spec Ran:     recorridos.cy.js                                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1440x2941)
+     as/cypress/capturas/recorridos.cy.js/01---Busca-desde-Inicio-y-consulta-vuelos-y               
+     -hoteles-del-destino-aplicacion.png                                                            
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/01---Busca-desde-Inicio-y-consulta-vuelos-y               
+     -hoteles-del-destino.png                                                                       
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1440x1922)
+     as/cypress/capturas/recorridos.cy.js/02---Combina-filtros-y-conserva-la-búsqueda               
+     -al-volver-del-detalle-aplicacion.png                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/02---Combina-filtros-y-conserva-la-búsqueda               
+     -al-volver-del-detalle.png                                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1440x2446)
+     as/cypress/capturas/recorridos.cy.js/03---Selecciona-vuelo-y-hotel-calcula-el-to               
+     tal-y-excluye-agotados-aplicacion.png                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/03---Selecciona-vuelo-y-hotel-calcula-el-to               
+     tal-y-excluye-agotados.png                                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/04-estadia-siete-noches.png                               
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1440x2966)
+     as/cypress/capturas/recorridos.cy.js/04---Cambia-estadía-fecha-y-destino-sin-reu               
+     tilizar-selecciones-anteriores-aplicacion.png                                                  
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/04---Cambia-estadía-fecha-y-destino-sin-reu               
+     tilizar-selecciones-anteriores.png                                                             
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/05-error-rest.png                                         
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1440x1922)
+     as/cypress/capturas/recorridos.cy.js/05---Muestra-un-error-REST-y-recupera-el-ca               
+     tálogo-al-reintentar-aplicacion.png                                                            
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/05---Muestra-un-error-REST-y-recupera-el-ca               
+     tálogo-al-reintentar.png                                                                       
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/06-datos-parciales.png                                    
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1440x2941)
+     as/cypress/capturas/recorridos.cy.js/06---Recupera-un-error-GraphQL-y-permite-us               
+     ar-los-vuelos-de-una-respuesta-parcial-aplicacion.png                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/06---Recupera-un-error-GraphQL-y-permite-us               
+     ar-los-vuelos-de-una-respuesta-parcial.png                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci     (390x4941)
+     as/cypress/capturas/recorridos.cy.js/07---Navega-en-móvil-cierra-el-menú-con-Esc               
+     ape-y-planifica-sin-desbordamiento-aplicacion.png                                              
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/07---Navega-en-móvil-cierra-el-menú-con-Esc               
+     ape-y-planifica-sin-desbordamiento.png                                                         
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1440x1922)
+     as/cypress/capturas/recorridos.cy.js/08---Explica-destinos-y-rutas-inexistentes-               
+     y-permite-volver-al-catálogo-aplicacion.png                                                    
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/08---Explica-destinos-y-rutas-inexistentes-               
+     y-permite-volver-al-catálogo.png                                                               
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1440x1982)
+     as/cypress/capturas/recorridos.cy.js/09---Distingue-carga-lenta-catálogo-vacío-y               
+     -búsqueda-sin-coincidencias-aplicacion.png                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/09---Distingue-carga-lenta-catálogo-vacío-y               
+     -búsqueda-sin-coincidencias.png                                                                
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  recorridos.cy.js                         00:26        9        9        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:26        9        9        -        -        -  
+
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Chrome 158 (headless)                                                          │
+  │ Node Version:   v24.21.0 (/usr/local/bin/node)                                                 │
+  │ Specs:          1 found (produccion.cy.js)                                                     │
+  │ Searched:       cypress/e2e/produccion.cy.js                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  produccion.cy.js                                                                (1 of 1)
+
+
+  Rumbo compilado para producción
+    ✓ 10 - Recarga el detalle, limpia selecciones e ignora parámetros de desarrollo (1916ms)
+
+
+  1 passing (3s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  2                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     2 seconds                                                                        │
+  │ Spec Ran:     produccion.cy.js                                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1440x2767)
+     as/cypress/capturas/produccion.cy.js/10---Recarga-el-detalle-limpia-selecciones-               
+     e-ignora-parámetros-de-desarrollo-aplicacion.png                                               
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidenci    (1920x1113)
+     as/cypress/capturas/produccion.cy.js/10---Recarga-el-detalle-limpia-selecciones-               
+     e-ignora-parámetros-de-desarrollo.png                                                          
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  produccion.cy.js                         00:02        1        1        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:02        1        1        -        -        -  
+

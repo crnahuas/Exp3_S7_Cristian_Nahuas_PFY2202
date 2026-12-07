@@ -1,0 +1,13 @@
+{
+  "motor": "chromium",
+  "version": "159.0.8154.6",
+  "proyecto": "chromium",
+  "caso": "móvil mantiene navegación y opciones sin desbordamiento",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "fecha": "2026-12-07T23:14:01.766Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4180/"
+}

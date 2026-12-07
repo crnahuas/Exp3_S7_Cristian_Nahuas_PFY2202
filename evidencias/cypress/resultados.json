@@ -1,0 +1,605 @@
+[
+  {
+    "mode": "desarrollo",
+    "browserName": "chrome",
+    "browserPath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "browserVersion": "158.0.8127.108",
+    "config": {
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "video": false,
+      "screenshotOnRunFailure": true,
+      "screenshotsFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas",
+      "trashAssetsBeforeRuns": false,
+      "retries": 0,
+      "defaultCommandTimeout": 10000,
+      "baseUrl": "http://127.0.0.1:5177",
+      "specPattern": "cypress/e2e/recorridos.cy.js",
+      "supportFile": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/support/e2e.js",
+      "testIsolation": true,
+      "projectRoot": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7",
+      "projectName": "semana 7",
+      "configFile": "cypress.config.js",
+      "isTextTerminal": true,
+      "animationDistanceThreshold": 5,
+      "arch": "arm64",
+      "blockHosts": null,
+      "chromeWebSecurity": true,
+      "clientCertificates": [],
+      "defaultBrowser": null,
+      "downloadsFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/downloads",
+      "env": {},
+      "expose": {},
+      "experimentalCspAllowList": false,
+      "experimentalInteractiveRunEvents": false,
+      "experimentalRunAllSpecs": false,
+      "experimentalModifyObstructiveThirdPartyCode": false,
+      "injectDocumentDomain": false,
+      "experimentalOriginDependencies": false,
+      "experimentalSingleTabRunMode": false,
+      "experimentalWebKitSupport": false,
+      "visibilityStrategy": "modern",
+      "fileServerFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7",
+      "fixturesFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/fixtures",
+      "forceHttp1": false,
+      "excludeSpecPattern": "*.hot-update.js",
+      "includeShadowDom": false,
+      "justInTimeCompile": true,
+      "keystrokeDelay": null,
+      "manageBrowserMemory": true,
+      "modifyObstructiveCode": true,
+      "numTestsKeptInMemory": 0,
+      "platform": "darwin",
+      "pageLoadTimeout": 60000,
+      "port": 56150,
+      "projectId": null,
+      "redirectionLimit": 20,
+      "removeSRIAttributes": false,
+      "reporter": "spec",
+      "reporterOptions": null,
+      "requestTimeout": 5000,
+      "resolvedNodePath": "/usr/local/bin/node",
+      "resolvedNodeVersion": "24.21.0",
+      "responseTimeout": 30000,
+      "slowTestThreshold": 10000,
+      "scrollBehavior": "top",
+      "taskTimeout": 60000,
+      "trustedCertificates": [],
+      "userAgent": null,
+      "videoCompression": false,
+      "videosFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/videos",
+      "waitForAnimations": true,
+      "watchForFileChanges": false,
+      "browsers": [
+        {
+          "channel": "stable",
+          "displayName": "Chrome",
+          "family": "chromium",
+          "majorVersion": "158",
+          "name": "chrome",
+          "path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+          "version": "158.0.8127.108"
+        },
+        {
+          "channel": "stable",
+          "displayName": "Electron",
+          "family": "chromium",
+          "majorVersion": 150,
+          "name": "electron",
+          "path": "",
+          "version": "150.0.7871.250"
+        }
+      ],
+      "cypressBinaryRoot": "/Users/cristian/Library/Caches/Cypress/16.5.0/Cypress.app/Contents/Resources/app",
+      "hosts": null,
+      "isInteractive": false,
+      "version": "16.5.0",
+      "testingType": "e2e",
+      "browser": null,
+      "cypressInternalEnv": "production"
+    },
+    "cypressVersion": "16.5.0",
+    "endedTestsAt": "2026-12-07T22:38:28.006Z",
+    "osName": "darwin",
+    "osVersion": "macOS - 26.5.1",
+    "runs": [
+      {
+        "error": null,
+        "reporter": "spec",
+        "reporterStats": {
+          "suites": 1,
+          "tests": 9,
+          "passes": 9,
+          "pending": 0,
+          "failures": 0,
+          "start": "2026-12-07T22:38:01.348Z",
+          "end": "2026-12-07T22:38:28.007Z",
+          "duration": 26659
+        },
+        "screenshots": [
+          {
+            "height": 2941,
+            "name": "01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:04.020Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/01---Busca-desde-Inicio-y-consulta-vuelos-y-hoteles-del-destino.png",
+            "takenAt": "2026-12-07T22:38:04.500Z",
+            "width": 1920
+          },
+          {
+            "height": 1922,
+            "name": "02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:07.257Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/02---Combina-filtros-y-conserva-la-búsqueda-al-volver-del-detalle.png",
+            "takenAt": "2026-12-07T22:38:07.646Z",
+            "width": 1920
+          },
+          {
+            "height": 2446,
+            "name": "03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:09.286Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/03---Selecciona-vuelo-y-hotel-calcula-el-total-y-excluye-agotados.png",
+            "takenAt": "2026-12-07T22:38:09.695Z",
+            "width": 1920
+          },
+          {
+            "height": 1113,
+            "name": "04-estadia-siete-noches",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/04-estadia-siete-noches.png",
+            "takenAt": "2026-12-07T22:38:11.576Z",
+            "width": 1920
+          },
+          {
+            "height": 2966,
+            "name": "04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:13.434Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/04---Cambia-estadía-fecha-y-destino-sin-reutilizar-selecciones-anteriores.png",
+            "takenAt": "2026-12-07T22:38:13.893Z",
+            "width": 1920
+          },
+          {
+            "height": 1113,
+            "name": "05-error-rest",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/05-error-rest.png",
+            "takenAt": "2026-12-07T22:38:14.616Z",
+            "width": 1920
+          },
+          {
+            "height": 1922,
+            "name": "05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:15.375Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/05---Muestra-un-error-REST-y-recupera-el-catálogo-al-reintentar.png",
+            "takenAt": "2026-12-07T22:38:15.694Z",
+            "width": 1920
+          },
+          {
+            "height": 1113,
+            "name": "06-datos-parciales",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/06-datos-parciales.png",
+            "takenAt": "2026-12-07T22:38:17.941Z",
+            "width": 1920
+          },
+          {
+            "height": 2941,
+            "name": "06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:18.450Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/06---Recupera-un-error-GraphQL-y-permite-usar-los-vuelos-de-una-respuesta-parcial.png",
+            "takenAt": "2026-12-07T22:38:18.902Z",
+            "width": 1920
+          },
+          {
+            "height": 4941,
+            "name": "07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:21.475Z",
+            "width": 390
+          },
+          {
+            "height": 1113,
+            "name": "07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/07---Navega-en-móvil-cierra-el-menú-con-Escape-y-planifica-sin-desbordamiento.png",
+            "takenAt": "2026-12-07T22:38:21.726Z",
+            "width": 1920
+          },
+          {
+            "height": 1922,
+            "name": "08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:22.972Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/08---Explica-destinos-y-rutas-inexistentes-y-permite-volver-al-catálogo.png",
+            "takenAt": "2026-12-07T22:38:23.305Z",
+            "width": 1920
+          },
+          {
+            "height": 1982,
+            "name": "09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:27.332Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/recorridos.cy.js/09---Distingue-carga-lenta-catálogo-vacío-y-búsqueda-sin-coincidencias.png",
+            "takenAt": "2026-12-07T22:38:27.712Z",
+            "width": 1920
+          }
+        ],
+        "spec": {
+          "absolute": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/e2e/recorridos.cy.js",
+          "fileExtension": ".js",
+          "fileName": "recorridos",
+          "name": "recorridos.cy.js",
+          "relative": "cypress/e2e/recorridos.cy.js"
+        },
+        "stats": {
+          "duration": 26660,
+          "endedAt": "2026-12-07T22:38:28.006Z",
+          "failures": 0,
+          "passes": 9,
+          "pending": 0,
+          "skipped": 0,
+          "startedAt": "2026-12-07T22:38:01.346Z",
+          "suites": 1,
+          "tests": 9
+        },
+        "tests": [
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 3406,
+            "state": "passed",
+            "title": [
+              "Rumbo: recorridos E2E con REST, Apollo y MSW",
+              "01 - Busca desde Inicio y consulta vuelos y hoteles del destino"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 3185,
+            "state": "passed",
+            "title": [
+              "Rumbo: recorridos E2E con REST, Apollo y MSW",
+              "02 - Combina filtros y conserva la búsqueda al volver del detalle"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 1953,
+            "state": "passed",
+            "title": [
+              "Rumbo: recorridos E2E con REST, Apollo y MSW",
+              "03 - Selecciona vuelo y hotel, calcula el total y excluye agotados"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 4236,
+            "state": "passed",
+            "title": [
+              "Rumbo: recorridos E2E con REST, Apollo y MSW",
+              "04 - Cambia estadía, fecha y destino sin reutilizar selecciones anteriores"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 1845,
+            "state": "passed",
+            "title": [
+              "Rumbo: recorridos E2E con REST, Apollo y MSW",
+              "05 - Muestra un error REST y recupera el catálogo al reintentar"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 3114,
+            "state": "passed",
+            "title": [
+              "Rumbo: recorridos E2E con REST, Apollo y MSW",
+              "06 - Recupera un error GraphQL y permite usar los vuelos de una respuesta parcial"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 2817,
+            "state": "passed",
+            "title": [
+              "Rumbo: recorridos E2E con REST, Apollo y MSW",
+              "07 - Navega en móvil, cierra el menú con Escape y planifica sin desbordamiento"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 1634,
+            "state": "passed",
+            "title": [
+              "Rumbo: recorridos E2E con REST, Apollo y MSW",
+              "08 - Explica destinos y rutas inexistentes y permite volver al catálogo"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 4449,
+            "state": "passed",
+            "title": [
+              "Rumbo: recorridos E2E con REST, Apollo y MSW",
+              "09 - Distingue carga lenta, catálogo vacío y búsqueda sin coincidencias"
+            ]
+          }
+        ],
+        "video": null
+      }
+    ],
+    "startedTestsAt": "2026-12-07T22:38:01.346Z",
+    "totalDuration": 26660,
+    "totalFailed": 0,
+    "totalPassed": 9,
+    "totalPending": 0,
+    "totalSkipped": 0,
+    "totalSuites": 1,
+    "totalTests": 9
+  },
+  {
+    "mode": "produccion",
+    "browserName": "chrome",
+    "browserPath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "browserVersion": "158.0.8127.108",
+    "config": {
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "video": false,
+      "screenshotOnRunFailure": true,
+      "screenshotsFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas",
+      "trashAssetsBeforeRuns": false,
+      "retries": 0,
+      "defaultCommandTimeout": 10000,
+      "baseUrl": "http://127.0.0.1:4180",
+      "specPattern": "cypress/e2e/produccion.cy.js",
+      "supportFile": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/support/e2e.js",
+      "testIsolation": true,
+      "projectRoot": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7",
+      "projectName": "semana 7",
+      "configFile": "cypress.config.js",
+      "isTextTerminal": true,
+      "animationDistanceThreshold": 5,
+      "arch": "arm64",
+      "blockHosts": null,
+      "chromeWebSecurity": true,
+      "clientCertificates": [],
+      "defaultBrowser": null,
+      "downloadsFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/downloads",
+      "env": {},
+      "expose": {},
+      "experimentalCspAllowList": false,
+      "experimentalInteractiveRunEvents": false,
+      "experimentalRunAllSpecs": false,
+      "experimentalModifyObstructiveThirdPartyCode": false,
+      "injectDocumentDomain": false,
+      "experimentalOriginDependencies": false,
+      "experimentalSingleTabRunMode": false,
+      "experimentalWebKitSupport": false,
+      "visibilityStrategy": "modern",
+      "fileServerFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7",
+      "fixturesFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/fixtures",
+      "forceHttp1": false,
+      "excludeSpecPattern": "*.hot-update.js",
+      "includeShadowDom": false,
+      "justInTimeCompile": true,
+      "keystrokeDelay": null,
+      "manageBrowserMemory": true,
+      "modifyObstructiveCode": true,
+      "numTestsKeptInMemory": 0,
+      "platform": "darwin",
+      "pageLoadTimeout": 60000,
+      "port": 56231,
+      "projectId": null,
+      "redirectionLimit": 20,
+      "removeSRIAttributes": false,
+      "reporter": "spec",
+      "reporterOptions": null,
+      "requestTimeout": 5000,
+      "resolvedNodePath": "/usr/local/bin/node",
+      "resolvedNodeVersion": "24.21.0",
+      "responseTimeout": 30000,
+      "slowTestThreshold": 10000,
+      "scrollBehavior": "top",
+      "taskTimeout": 60000,
+      "trustedCertificates": [],
+      "userAgent": null,
+      "videoCompression": false,
+      "videosFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/videos",
+      "waitForAnimations": true,
+      "watchForFileChanges": false,
+      "browsers": [
+        {
+          "channel": "stable",
+          "displayName": "Chrome",
+          "family": "chromium",
+          "majorVersion": "158",
+          "name": "chrome",
+          "path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+          "version": "158.0.8127.108"
+        },
+        {
+          "channel": "stable",
+          "displayName": "Electron",
+          "family": "chromium",
+          "majorVersion": 150,
+          "name": "electron",
+          "path": "",
+          "version": "150.0.7871.250"
+        }
+      ],
+      "cypressBinaryRoot": "/Users/cristian/Library/Caches/Cypress/16.5.0/Cypress.app/Contents/Resources/app",
+      "hosts": null,
+      "isInteractive": false,
+      "version": "16.5.0",
+      "testingType": "e2e",
+      "browser": null,
+      "cypressInternalEnv": "production"
+    },
+    "cypressVersion": "16.5.0",
+    "endedTestsAt": "2026-12-07T22:38:33.526Z",
+    "osName": "darwin",
+    "osVersion": "macOS - 26.5.1",
+    "runs": [
+      {
+        "error": null,
+        "reporter": "spec",
+        "reporterStats": {
+          "suites": 1,
+          "tests": 1,
+          "passes": 1,
+          "pending": 0,
+          "failures": 0,
+          "start": "2026-12-07T22:38:30.559Z",
+          "end": "2026-12-07T22:38:33.527Z",
+          "duration": 2968
+        },
+        "screenshots": [
+          {
+            "height": 2767,
+            "name": "10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/produccion.cy.js/10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo-aplicacion.png",
+            "takenAt": "2026-12-07T22:38:32.817Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/evidencias/cypress/capturas/produccion.cy.js/10---Recarga-el-detalle-limpia-selecciones-e-ignora-parámetros-de-desarrollo.png",
+            "takenAt": "2026-12-07T22:38:33.273Z",
+            "width": 1920
+          }
+        ],
+        "spec": {
+          "absolute": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/cypress/e2e/produccion.cy.js",
+          "fileExtension": ".js",
+          "fileName": "produccion",
+          "name": "produccion.cy.js",
+          "relative": "cypress/e2e/produccion.cy.js"
+        },
+        "stats": {
+          "duration": 2968,
+          "endedAt": "2026-12-07T22:38:33.526Z",
+          "failures": 0,
+          "passes": 1,
+          "pending": 0,
+          "skipped": 0,
+          "startedAt": "2026-12-07T22:38:30.558Z",
+          "suites": 1,
+          "tests": 1
+        },
+        "tests": [
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 2966,
+            "state": "passed",
+            "title": [
+              "Rumbo compilado para producción",
+              "10 - Recarga el detalle, limpia selecciones e ignora parámetros de desarrollo"
+            ]
+          }
+        ],
+        "video": null
+      }
+    ],
+    "startedTestsAt": "2026-12-07T22:38:30.558Z",
+    "totalDuration": 2968,
+    "totalFailed": 0,
+    "totalPassed": 1,
+    "totalPending": 0,
+    "totalSkipped": 0,
+    "totalSuites": 1,
+    "totalTests": 1
+  }
+]

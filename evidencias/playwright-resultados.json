@@ -1,0 +1,1273 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/playwright.config.js",
+    "rootDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "testIgnore": [
+          "**/development.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "testIgnore": [
+          "**/development.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "testIgnore": [
+          "**/development.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desarrollo",
+        "name": "desarrollo",
+        "testDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/development.spec.js"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "snapshotDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "testIgnore": "**/development.spec.js",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4180",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "trace": "retain-on-failure",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "snapshotDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "testIgnore": "**/development.spec.js",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4180",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "trace": "retain-on-failure",
+          "browserName": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "snapshotDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "testIgnore": "**/development.spec.js",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4180",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "trace": "retain-on-failure",
+          "browserName": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desarrollo",
+        "testDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "snapshotDir": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/tests/e2e",
+        "testIgnore": [],
+        "testMatch": "**/development.spec.js",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5177",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "trace": "retain-on-failure",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desarrollo"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidencias/playwright-resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "travel.spec.js",
+      "file": "travel.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "inicio usa REST y el buscador conduce al destino",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2340,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:13:49.986Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "01-inicio-escritorio",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-inicio-usa-REST-y-el-buscador-conduce-al-destino-chromium/attachments/01-inicio-escritorio-3c5c86b0d43dc32fa14aefde8bbbf2d22938e784.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2445,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:11.281Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "01-inicio-escritorio",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-inicio-usa-REST-y-el-buscador-conduce-al-destino-firefox/attachments/01-inicio-escritorio-d77e30522bd26d3620b182db11a288ea028ca18a.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2524,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:44.622Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "01-inicio-escritorio",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-inicio-usa-REST-y-el-buscador-conduce-al-destino-webkit/attachments/01-inicio-escritorio-cab30fccbb8bad3ee78f1e8870d7d3e3e8fb6d66.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-3c3091b3d340280acbd2",
+          "file": "travel.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "filtros, búsqueda e historial no repiten las consultas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2854,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:13:52.576Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "02-destinos-escritorio",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-chromium/attachments/02-destinos-escritorio-37ee5feef4af3ecf7850c987ad44d84ac3092b14.png"
+                    },
+                    {
+                      "name": "03-filtro-cultura",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-chromium/attachments/03-filtro-cultura-e5208234c9f046b29c0fe911656a0e53bce59c2e.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2420,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:14.755Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "02-destinos-escritorio",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-firefox/attachments/02-destinos-escritorio-a007610843ade1b101f210c219d5f64366afbc95.png"
+                    },
+                    {
+                      "name": "03-filtro-cultura",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-firefox/attachments/03-filtro-cultura-223029e40390b80c355b94f420622ad9e9f7158d.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3031,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:47.642Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "02-destinos-escritorio",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-webkit/attachments/02-destinos-escritorio-08cd886e305aa96b49618658f08475298e299759.png"
+                    },
+                    {
+                      "name": "03-filtro-cultura",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-webkit/attachments/03-filtro-cultura-349f51a659672f5fec35e11121b806adb58db0e9.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-1f2ef64a0743fdf28423",
+          "file": "travel.spec.js",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "REST y GraphQL entregan opciones coherentes y calculan el total",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3639,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:13:55.438Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "04-detalle-y-resumen",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-REST-y-GraphQL-entr-31f71-erentes-y-calculan-el-total-chromium/attachments/04-detalle-y-resumen-b5cc7ef42b9b747cc1beb04faa5cf6ff9642c0a6.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3739,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:17.180Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "04-detalle-y-resumen",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-REST-y-GraphQL-entr-31f71-erentes-y-calculan-el-total-firefox/attachments/04-detalle-y-resumen-5f16d797f3d8a09cef87bc23f0e43bdd64ae037b.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3822,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:50.682Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "04-detalle-y-resumen",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-REST-y-GraphQL-entr-31f71-erentes-y-calculan-el-total-webkit/attachments/04-detalle-y-resumen-8d4985715ca2fc69d05b7258875d43c8eba96467.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-7afbfe77ee4e57ef1c13",
+          "file": "travel.spec.js",
+          "line": 70,
+          "column": 1
+        },
+        {
+          "title": "producción ignora simulación y un destino inexistente no consulta GraphQL",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1823,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:13:59.082Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "05-destino-inexistente",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-producción-ignora-s-01601-istente-no-consulta-GraphQL-chromium/attachments/05-destino-inexistente-d719f810ce014fc7a77151bc374432f933f4274b.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2748,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:20.924Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "05-destino-inexistente",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-producción-ignora-s-01601-istente-no-consulta-GraphQL-firefox/attachments/05-destino-inexistente-4160f88822d5971b4f80a795c593ee5f39b9d0b4.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2769,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:54.509Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "05-destino-inexistente",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-producción-ignora-s-01601-istente-no-consulta-GraphQL-webkit/attachments/05-destino-inexistente-258d414f0ee5cb42f8c40c70fbcc21ddec287d7f.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-0e742c19e5bd526f2c85",
+          "file": "travel.spec.js",
+          "line": 123,
+          "column": 1
+        },
+        {
+          "title": "móvil mantiene navegación y opciones sin desbordamiento",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3223,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:00.910Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "06-inicio-movil",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-chromium/attachments/06-inicio-movil-c5cd25913f9fa86c7857ddec5a69673142c9805f.png"
+                    },
+                    {
+                      "name": "07-destinos-movil",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-chromium/attachments/07-destinos-movil-2337e96db3644a1a89d2b1743257b81d0b52002c.png"
+                    },
+                    {
+                      "name": "08-detalle-movil",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-chromium/attachments/08-detalle-movil-e61b73d0b219bdad34ef900e889e821fbd587766.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3169,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:23.677Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "06-inicio-movil",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-firefox/attachments/06-inicio-movil-7d6290c22884b81a5acef19444460b1c50c4f7f8.png"
+                    },
+                    {
+                      "name": "07-destinos-movil",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-firefox/attachments/07-destinos-movil-22640184d99d5db3803c0e8ea514fc689b6b8645.png"
+                    },
+                    {
+                      "name": "08-detalle-movil",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-firefox/attachments/08-detalle-movil-906f3bace903b60443290fbeb1a3b5529bd9e268.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3102,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:57.285Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "06-inicio-movil",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-webkit/attachments/06-inicio-movil-c5e43df221a02d82f0347313af62546e6c56f9b3.png"
+                    },
+                    {
+                      "name": "07-destinos-movil",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-webkit/attachments/07-destinos-movil-746c4e0fb938e07a2efe122d636cf0eaa2fbe503.png"
+                    },
+                    {
+                      "name": "08-detalle-movil",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-webkit/attachments/08-detalle-movil-7c452174acbccc4c6c5ce53ffa6fa6e4f67dcabe.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-c84977c096b8a428387c",
+          "file": "travel.spec.js",
+          "line": 149,
+          "column": 1
+        },
+        {
+          "title": "rutas desconocidas y navegación por teclado conservan foco",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 238,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:04.137Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 366,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:26.850Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 391,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:15:00.392Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-2d06701c5a09f01de17c",
+          "file": "travel.spec.js",
+          "line": 196,
+          "column": 1
+        },
+        {
+          "title": "funciona bajo el subdirectorio de GitHub Pages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1735,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:04.378Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1873,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:27.219Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1928,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:15:00.786Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-562943657e61c92fa4e4",
+          "file": "travel.spec.js",
+          "line": 224,
+          "column": 1
+        },
+        {
+          "title": "configura la estadía y recalcula fechas y precio sin conservar selecciones anteriores",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2862,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:06.118Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "15-estadia-siete-noches",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-configura-la-estadí-f09eb-rvar-selecciones-anteriores-chromium/attachments/15-estadia-siete-noches-99e23fa067c148094129da11cf39fa3277aa1a2e.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3067,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:29.096Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "15-estadia-siete-noches",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-configura-la-estadí-f09eb-rvar-selecciones-anteriores-firefox/attachments/15-estadia-siete-noches-b22753150a15d0d4310a4bdb43ef62f69e6facd8.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3016,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:15:02.718Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "15-estadia-siete-noches",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-configura-la-estadí-f09eb-rvar-selecciones-anteriores-webkit/attachments/15-estadia-siete-noches-61208ec0bc00bfd6299afbcdc37749e1605d1b81.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-f1b0e1869eb1e26cd68e",
+          "file": "travel.spec.js",
+          "line": 255,
+          "column": 1
+        },
+        {
+          "title": "se adapta a pantallas pequeñas y tablet",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2100,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:08.983Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "13-destinos-tablet",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-chromium/attachments/13-destinos-tablet-c12f2155263b34c02f9ea4316cad2d63c009b314.png"
+                    },
+                    {
+                      "name": "14-detalle-tablet",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-chromium/attachments/14-detalle-tablet-f98863a9d4e4f568cddfce150b5e54ad6551e4d2.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2173,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:14:32.168Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "13-destinos-tablet",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-firefox/attachments/13-destinos-tablet-889638dc9d4b493936c4d28d26064d177b7be16c.png"
+                    },
+                    {
+                      "name": "14-detalle-tablet",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-firefox/attachments/14-detalle-tablet-fa10102f43be05cd801354261b4948bf9e7daa83.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2223,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:15:05.738Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "13-destinos-tablet",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-webkit/attachments/13-destinos-tablet-8b109ca485e5fa3a1978025be22f9f10d8e9d730.png"
+                    },
+                    {
+                      "name": "14-detalle-tablet",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-webkit/attachments/14-detalle-tablet-49cc6cdcb1de845bcf3cd590dc09de6670cde777.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-282c1860fe1f6cc60175",
+          "file": "travel.spec.js",
+          "line": 295,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "development.spec.js",
+      "file": "development.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "REST muestra carga lenta, errores, vacío y recuperación",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desarrollo",
+              "projectName": "desarrollo",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7704,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:15:08.173Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "09-carga-rest",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/development-REST-muestra-c-64929-rrores-vacío-y-recuperación-desarrollo/attachments/09-carga-rest-4d4ece614b5206297d133fb51efb4726cfcebd98.png"
+                    },
+                    {
+                      "name": "10-error-rest-500",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/development-REST-muestra-c-64929-rrores-vacío-y-recuperación-desarrollo/attachments/10-error-rest-500-e3f5568d7f9c1aa2c70626b7517a2f6d9e209420.png"
+                    },
+                    {
+                      "name": "10-error-rest-404",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/development-REST-muestra-c-64929-rrores-vacío-y-recuperación-desarrollo/attachments/10-error-rest-404-9052b5fc4c1fb216bcb02e0941fa1a77a59f14b3.png"
+                    },
+                    {
+                      "name": "10-error-rest-network",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/development-REST-muestra-c-64929-rrores-vacío-y-recuperación-desarrollo/attachments/10-error-rest-network-dfa92ea656151be937f976b474323db3375e6aaa.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "18b37fc3d7de3aa10bf9-41c4c8badadc66af0cd1",
+          "file": "development.spec.js",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "GraphQL distingue error, datos parciales y vacío",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desarrollo",
+              "projectName": "desarrollo",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3959,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T23:15:16.126Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "11-error-graphql",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/development-GraphQL-distingue-error-datos-parciales-y-vacío-desarrollo/attachments/11-error-graphql-c399a3eac532a099079b18f4ffb07cf68e1271f5.png"
+                    },
+                    {
+                      "name": "12-datos-parciales",
+                      "contentType": "image/png",
+                      "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 7/test-results/development-GraphQL-distingue-error-datos-parciales-y-vacío-desarrollo/attachments/12-datos-parciales-5c5c8e5932919fc9b55fc52306cfe67b9031753e.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "18b37fc3d7de3aa10bf9-a037442ec16a221ea3b1",
+          "file": "development.spec.js",
+          "line": 31,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-07T23:13:48.662Z",
+    "duration": 91475.471,
+    "expected": 29,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

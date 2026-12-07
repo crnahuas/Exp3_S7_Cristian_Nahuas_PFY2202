@@ -1,0 +1,13 @@
+{
+  "motor": "firefox",
+  "version": "159.0",
+  "proyecto": "firefox",
+  "caso": "móvil mantiene navegación y opciones sin desbordamiento",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "fecha": "2026-12-07T23:14:25.642Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4180/#/destinos"
+}

@@ -1,0 +1,62 @@
+
+> pruebas-e2e-cristian-nahuas-pfy2202@1.0.0 test:coverage
+> jest --runInBand --coverage --json --outputFile=evidencias/jest-resultados.json
+
+------------------------|---------|----------|---------|---------|-------------------
+File                    | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+------------------------|---------|----------|---------|---------|-------------------
+All files               |   96.01 |    94.26 |   97.14 |   97.06 |                   
+ src                    |   96.29 |      100 |   88.88 |     100 |                   
+  App.jsx               |     100 |      100 |     100 |     100 |                   
+  main.jsx              |   93.75 |      100 |   66.66 |     100 |                   
+ src/components         |     100 |    94.06 |     100 |     100 |                   
+  Brand.jsx             |     100 |      100 |     100 |     100 |                   
+  DestinationCard.jsx   |     100 |      100 |     100 |     100 |                   
+  EmptyState.jsx        |     100 |      100 |     100 |     100 |                   
+  FlightCard.jsx        |     100 |      100 |     100 |     100 |                   
+  HotelCard.jsx         |     100 |      100 |     100 |     100 |                   
+  Icon.jsx              |     100 |    66.66 |     100 |     100 | 99                
+  RequestState.jsx      |     100 |      100 |     100 |     100 |                   
+  ServiceControls.jsx   |     100 |      100 |     100 |     100 |                   
+  TravelImage.jsx       |     100 |    81.81 |     100 |     100 | 16-17             
+  TravelPlanner.jsx     |     100 |     90.9 |     100 |     100 | 62-63,99          
+  TripSummary.jsx       |     100 |      100 |     100 |     100 |                   
+ src/config             |     100 |      100 |     100 |     100 |                   
+  navigation.js         |     100 |      100 |     100 |     100 |                   
+ src/dev                |     100 |      100 |     100 |     100 |                   
+  ServiceControls.jsx   |     100 |      100 |     100 |     100 |                   
+  useDemoScenario.js    |     100 |      100 |     100 |     100 |                   
+ src/hooks              |     100 |    97.75 |     100 |     100 |                   
+  useDemoScenario.js    |     100 |      100 |     100 |     100 |                   
+  useDestinations.js    |     100 |      100 |     100 |     100 |                   
+  usePageTitle.js       |     100 |      100 |     100 |     100 |                   
+  useResource.js        |     100 |     90.9 |     100 |     100 | 6                 
+  useTravelOptions.js   |     100 |     98.3 |     100 |     100 | 10                
+ src/layout             |   91.66 |     87.5 |    87.5 |    91.3 |                   
+  Layout.jsx            |   91.66 |     87.5 |    87.5 |    91.3 | 28-29             
+ src/mocks              |   93.93 |     93.9 |     100 |   98.21 |                   
+  browser.js            |       0 |      100 |     100 |       0 | 3                 
+  data.js               |     100 |      100 |     100 |     100 |                   
+  handlers.js           |   90.62 |    87.87 |     100 |     100 | 8,18,51,62        
+  schema.js             |     100 |    96.29 |     100 |     100 | 22                
+ src/pages              |   91.95 |    88.23 |   94.28 |    92.5 |                   
+  DestinationDetail.jsx |     100 |    92.85 |     100 |     100 | 62                
+  Destinations.jsx      |   86.79 |     91.3 |    90.9 |    87.5 | 30-35,63          
+  Home.jsx              |     100 |     62.5 |     100 |     100 | 21-23             
+  HowToTravel.jsx       |     100 |      100 |     100 |     100 |                   
+  NotFound.jsx          |     100 |      100 |     100 |     100 |                   
+ src/services           |   98.14 |    96.38 |     100 |   97.95 |                   
+  api.js                |     100 |       92 |     100 |     100 | 9,13              
+  apollo.js             |     100 |      100 |     100 |     100 |                   
+  queryClient.js        |     100 |      100 |     100 |     100 |                   
+  validators.js         |   96.15 |    98.21 |     100 |   95.45 | 7                 
+ src/utils              |     100 |      100 |     100 |     100 |                   
+  format.js             |     100 |      100 |     100 |     100 |                   
+------------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 11 passed, 11 total
+Tests:       112 passed, 112 total
+Snapshots:   0 total
+Time:        3.823 s, estimated 4 s
+Ran all test suites.
+Test results written to: evidencias/jest-resultados.json

@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07T22:38:33.599Z",
+  "timezone": "America/Santiago",
+  "ok": true,
+  "checks": [
+    {
+      "name": "ESLint",
+      "code": 0,
+      "file": "lint-salida.txt"
+    },
+    {
+      "name": "Jest y RTL",
+      "code": 0,
+      "file": "jest-salida.txt"
+    },
+    {
+      "name": "Cypress E2E",
+      "code": 0,
+      "file": "cypress-salida.txt"
+    }
+  ],
+  "jest": {
+    "tests": 112,
+    "passed": 112
+  },
+  "coverage": {
+    "lines": {
+      "total": 341,
+      "covered": 331,
+      "skipped": 0,
+      "pct": 97.06
+    },
+    "statements": {
+      "total": 376,
+      "covered": 361,
+      "skipped": 0,
+      "pct": 96.01
+    },
+    "functions": {
+      "total": 140,
+      "covered": 136,
+      "skipped": 0,
+      "pct": 97.14
+    },
+    "branches": {
+      "total": 471,
+      "covered": 444,
+      "skipped": 0,
+      "pct": 94.26
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": 100
+    }
+  },
+  "cypress": [
+    {
+      "mode": "desarrollo",
+      "tests": 9,
+      "passed": 9,
+      "failed": 0,
+      "browser": "chrome",
+      "version": "158.0.8127.108"
+    },
+    {
+      "mode": "produccion",
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "browser": "chrome",
+      "version": "158.0.8127.108"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "motor": "firefox",
+  "version": "159.0",
+  "proyecto": "firefox",
+  "caso": "configura la estadía y recalcula fechas y precio sin conservar selecciones anteriores",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "fecha": "2026-12-07T23:14:31.151Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4180/#/destinos/puerto-natales"
+}

@@ -1,0 +1,13 @@
+{
+  "motor": "webkit",
+  "version": "27.2",
+  "proyecto": "webkit",
+  "caso": "se adapta a pantallas pequeñas y tablet",
+  "viewport": {
+    "width": 768,
+    "height": 950
+  },
+  "fecha": "2026-12-07T23:15:07.811Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4180/#/destinos/san-pedro"
+}

@@ -1,0 +1,13 @@
+{
+  "motor": "chromium",
+  "version": "159.0.8154.6",
+  "proyecto": "desarrollo",
+  "caso": "REST muestra carga lenta, errores, vacío y recuperación",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "fecha": "2026-12-07T23:15:13.974Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:5177/#/destinos?rest=404"
+}

@@ -1,0 +1,13 @@
+{
+  "motor": "chromium",
+  "version": "159.0.8154.6",
+  "proyecto": "desarrollo",
+  "caso": "GraphQL distingue error, datos parciales y vacío",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "fecha": "2026-12-07T23:15:17.208Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:5177/#/destinos/cusco?gql=graphql"
+}
